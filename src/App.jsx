@@ -10,6 +10,10 @@ import {
 import StockChart from "./components/StockChart";
 import PredictionCard from "./components/PredictionCard";
 
+// Configure API base URL
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+axios.defaults.baseURL = API_BASE_URL;
+
 function App() {
   const [stocks, setStocks] = useState([]);
   const [selectedStock, setSelectedStock] = useState(null);
