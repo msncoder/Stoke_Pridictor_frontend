@@ -10,8 +10,8 @@ import {
 import StockChart from "./components/StockChart";
 import PredictionCard from "./components/PredictionCard";
 
-// Configure API base URL
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+// Configure API base URL — falls back to production Render URL if env var is not set
+const API_BASE_URL = import.meta.env.VITE_API_URL || "https://stoke-pridictor.onrender.com";
 axios.defaults.baseURL = API_BASE_URL;
 
 function App() {
