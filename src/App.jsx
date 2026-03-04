@@ -11,7 +11,8 @@ import StockChart from "./components/StockChart";
 import PredictionCard from "./components/PredictionCard";
 
 // Configure API base URL — falls back to production Render URL if env var is not set
-const API_BASE_URL = import.meta.env.VITE_API_URL || "https://stoke-pridictor.onrender.com";
+// Configure API base URL — falls back to Hugging Face production URL
+const API_BASE_URL = import.meta.env.VITE_API_URL || "https://saadev-stock-pridictor.hf.space";
 axios.defaults.baseURL = API_BASE_URL;
 
 function App() {
